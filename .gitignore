@@ -1,0 +1,31 @@
+# Laravel
+fileLaravelUts/vendor/
+fileLaravelUts/node_modules/
+fileLaravelUts/.env
+fileLaravelUts/storage/*.key
+fileLaravelUts/.phpunit.result.cache
+fileLaravelUts/Homestead.json
+fileLaravelUts/Homestead.yaml
+fileLaravelUts/npm-debug.log
+fileLaravelUts/yarn-error.log
+
+# Flutter
+Responsi-flutter/.dart_tool/
+Responsi-flutter/.flutter-plugins
+Responsi-flutter/.flutter-plugins-dependencies
+Responsi-flutter/.packages
+Responsi-flutter/build/
+Responsi-flutter/.flutter-plugins-dependencies
+Responsi-flutter/pubspec.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Misc
+*.log
+.env.local
